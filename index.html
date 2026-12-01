@@ -1,1 +1,226 @@
-<img src="python_capstone_project/reports/daily_attendance_trend.png">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Smart Attendance Tracker | Python Capstone Project</title>
+  <style>
+    :root {
+      --primary: #1e3a8a;
+      --accent: #0d9488;
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #1e293b;
+      --muted: #64748b;
+      --border: #e2e8f0;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    header {
+      background: linear-gradient(135deg, var(--primary), #2563eb);
+      color: #ffffff;
+      padding: 3.5rem 1.5rem;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 2.25rem;
+      margin-bottom: 0.5rem;
+      letter-spacing: -0.02em;
+    }
+
+    header p {
+      font-size: 1.1rem;
+      opacity: 0.9;
+      max-width: 620px;
+      margin: 0 auto 1.5rem;
+    }
+
+    .btn {
+      display: inline-block;
+      background-color: #ffffff;
+      color: var(--primary);
+      font-weight: 600;
+      padding: 0.7rem 1.4rem;
+      border-radius: 8px;
+      text-decoration: none;
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+    }
+
+    .btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15);
+    }
+
+    main {
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 2.5rem 1.5rem;
+    }
+
+    section {
+      margin-bottom: 3rem;
+    }
+
+    h2 {
+      font-size: 1.5rem;
+      color: var(--primary);
+      margin-bottom: 1rem;
+      border-bottom: 2px solid var(--border);
+      padding-bottom: 0.4rem;
+    }
+
+    .features {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1.25rem;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1.25rem;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04);
+    }
+
+    .card h3 {
+      font-size: 1.05rem;
+      margin-bottom: 0.4rem;
+      color: var(--accent);
+    }
+
+    .card p {
+      font-size: 0.92rem;
+      color: var(--muted);
+    }
+
+    .charts-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .chart-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1rem;
+      text-align: center;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04);
+    }
+
+    .chart-card img {
+      width: 100%;
+      height: auto;
+      border-radius: 6px;
+      margin-bottom: 0.75rem;
+      border: 1px solid var(--border);
+    }
+
+    .chart-card span {
+      font-weight: 600;
+      font-size: 0.95rem;
+      color: var(--text);
+    }
+
+    pre {
+      background: #0f172a;
+      color: #f8fafc;
+      padding: 1.1rem;
+      border-radius: 8px;
+      overflow-x: auto;
+      font-size: 0.9rem;
+    }
+
+    footer {
+      text-align: center;
+      padding: 2rem 1rem;
+      color: var(--muted);
+      font-size: 0.9rem;
+      border-top: 1px solid var(--border);
+    }
+
+    footer a {
+      color: var(--primary);
+      text-decoration: none;
+      font-weight: 500;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>📊 Smart Attendance Tracker</h1>
+    <p>A Python desktop application built with Tkinter, Pandas, and Matplotlib to manage student attendance and generate automated visual analytics.</p>
+    <a class="btn" href="https://github.com" target="_blank">View Source Code on GitHub</a>
+  </header>
+
+  <main>
+    <section>
+      <h2>Key Features</h2>
+      <div class="features">
+        <div class="card">
+          <h3>✅ Mark & Track Attendance</h3>
+          <p>Quickly log daily student attendance through an intuitive Tkinter desktop interface backed by CSV storage.</p>
+        </div>
+        <div class="card">
+          <h3>👥 Student Roster</h3>
+          <p>Add new students, browse enrolled records, and search individual attendance histories in seconds.</p>
+        </div>
+        <div class="card">
+          <h3>📈 Automated Analytics</h3>
+          <p>Generate visual trend charts and summary insights automatically with Pandas and Matplotlib.</p>
+        </div>
+        <div class="card">
+          <h3>📁 Portable CSV Data</h3>
+          <p>Lightweight file-based storage makes student records and attendance logs easy to inspect and export.</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Generated Analytics & Reports</h2>
+      <div class="charts-grid">
+        <div class="chart-card">
+          <img src="python_capstone_project/reports/daily_attendance_trend.png" alt="Daily Attendance Trend" />
+          <span>Daily Attendance Trend</span>
+        </div>
+        <div class="chart-card">
+          <img src="python_capstone_project/reports/attendance_distribution.png" alt="Attendance Distribution" />
+          <span>Attendance Distribution</span>
+        </div>
+        <div class="chart-card">
+          <img src="python_capstone_project/reports/student_attendance.png" alt="Student Attendance Breakdown" />
+          <span>Student-Wise Attendance</span>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>How to Run Locally</h2>
+      <pre>git clone https://github.com.git
+cd python_capstone_project/python_capstone_project
+pip install pandas matplotlib
+python Smart_attendance_tracker/main.py</pre>
+    </section>
+  </main>
+
+  <footer>
+    Built by <a href="https://github.com" target="_blank">Shagun Chaudhary</a> · Python Capstone Project
+  </footer>
+
+</body>
+</html>
