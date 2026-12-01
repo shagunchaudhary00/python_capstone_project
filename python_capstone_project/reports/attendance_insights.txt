@@ -1,0 +1,124 @@
+SMART ATTENDANCE TRACKER
+========================
+
+Total Registered Students: 60
+Average Attendance: 16.67%
+Highest Attendance: 100.00%
+Lowest Attendance: 0.00%
+Standard Deviation: 37.27
+
+STUDENTS BELOW 75%
+------------------
+Roll Number: 111
+Roll Number: 112
+Roll Number: 113
+Roll Number: 114
+Roll Number: 115
+Roll Number: 116
+Roll Number: 117
+Roll Number: 118
+Roll Number: 119
+Roll Number: 120
+Roll Number: 121
+Roll Number: 122
+Roll Number: 123
+Roll Number: 124
+Roll Number: 125
+Roll Number: 126
+Roll Number: 127
+Roll Number: 128
+Roll Number: 129
+Roll Number: 130
+Roll Number: 131
+Roll Number: 132
+Roll Number: 133
+Roll Number: 134
+Roll Number: 135
+Roll Number: 136
+Roll Number: 137
+Roll Number: 138
+Roll Number: 139
+Roll Number: 140
+Roll Number: 141
+Roll Number: 142
+Roll Number: 143
+Roll Number: 144
+Roll Number: 145
+Roll Number: 146
+Roll Number: 147
+Roll Number: 148
+Roll Number: 149
+Roll Number: 150
+Roll Number: 151
+Roll Number: 152
+Roll Number: 153
+Roll Number: 154
+Roll Number: 155
+Roll Number: 156
+Roll Number: 157
+Roll Number: 158
+Roll Number: 159
+Roll Number: 160
+
+INDIVIDUAL ATTENDANCE
+--------------------
+Roll Number: 101 | Attendance: 100.00%
+Roll Number: 102 | Attendance: 100.00%
+Roll Number: 103 | Attendance: 100.00%
+Roll Number: 104 | Attendance: 100.00%
+Roll Number: 105 | Attendance: 100.00%
+Roll Number: 106 | Attendance: 100.00%
+Roll Number: 107 | Attendance: 100.00%
+Roll Number: 108 | Attendance: 100.00%
+Roll Number: 109 | Attendance: 100.00%
+Roll Number: 110 | Attendance: 100.00%
+Roll Number: 111 | Attendance: 0.00%
+Roll Number: 112 | Attendance: 0.00%
+Roll Number: 113 | Attendance: 0.00%
+Roll Number: 114 | Attendance: 0.00%
+Roll Number: 115 | Attendance: 0.00%
+Roll Number: 116 | Attendance: 0.00%
+Roll Number: 117 | Attendance: 0.00%
+Roll Number: 118 | Attendance: 0.00%
+Roll Number: 119 | Attendance: 0.00%
+Roll Number: 120 | Attendance: 0.00%
+Roll Number: 121 | Attendance: 0.00%
+Roll Number: 122 | Attendance: 0.00%
+Roll Number: 123 | Attendance: 0.00%
+Roll Number: 124 | Attendance: 0.00%
+Roll Number: 125 | Attendance: 0.00%
+Roll Number: 126 | Attendance: 0.00%
+Roll Number: 127 | Attendance: 0.00%
+Roll Number: 128 | Attendance: 0.00%
+Roll Number: 129 | Attendance: 0.00%
+Roll Number: 130 | Attendance: 0.00%
+Roll Number: 131 | Attendance: 0.00%
+Roll Number: 132 | Attendance: 0.00%
+Roll Number: 133 | Attendance: 0.00%
+Roll Number: 134 | Attendance: 0.00%
+Roll Number: 135 | Attendance: 0.00%
+Roll Number: 136 | Attendance: 0.00%
+Roll Number: 137 | Attendance: 0.00%
+Roll Number: 138 | Attendance: 0.00%
+Roll Number: 139 | Attendance: 0.00%
+Roll Number: 140 | Attendance: 0.00%
+Roll Number: 141 | Attendance: 0.00%
+Roll Number: 142 | Attendance: 0.00%
+Roll Number: 143 | Attendance: 0.00%
+Roll Number: 144 | Attendance: 0.00%
+Roll Number: 145 | Attendance: 0.00%
+Roll Number: 146 | Attendance: 0.00%
+Roll Number: 147 | Attendance: 0.00%
+Roll Number: 148 | Attendance: 0.00%
+Roll Number: 149 | Attendance: 0.00%
+Roll Number: 150 | Attendance: 0.00%
+Roll Number: 151 | Attendance: 0.00%
+Roll Number: 152 | Attendance: 0.00%
+Roll Number: 153 | Attendance: 0.00%
+Roll Number: 154 | Attendance: 0.00%
+Roll Number: 155 | Attendance: 0.00%
+Roll Number: 156 | Attendance: 0.00%
+Roll Number: 157 | Attendance: 0.00%
+Roll Number: 158 | Attendance: 0.00%
+Roll Number: 159 | Attendance: 0.00%
+Roll Number: 160 | Attendance: 0.00%
