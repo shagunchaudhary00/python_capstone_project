@@ -84,7 +84,7 @@ Generated charts are automatically saved inside the `reports/` directory when cl
 ## 🛠️ Tech Stack
 
 - **Language:** Python 3
-- **GUI Framework:** Tkinter
+- **UNIVERSITY:** K.R. Mangalam University
 - **Data Analysis:** Pandas
 - **Data Visualization:** Matplotlib
 - **Storage:** CSV
@@ -93,10 +93,12 @@ Generated charts are automatically saved inside the `reports/` directory when cl
 
 ## 👤 Author
 
-|Shagun Chaudhary|2601010215|
-SEMESTER - 1st Semester
-SECTION - B 
-SUBJECT - Programming for Problem Solving using Python
-FACULTY MENTOR - Jyoti Yadav
+- **Shagun Chaudhary:** 2601010215
+- **SEMESTER:** - 1st Semester
+- **SECTION:** - B 
+- **SUBJECT:** - Programming for Problem Solving using Python
+- **FACULTY MENTOR:** - Jyoti Yadav
+
+---
 
 GitHub: [@shagunchaudhary00](https://github.com)
